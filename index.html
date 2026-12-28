@@ -210,6 +210,14 @@
     form.cform{grid-template-columns:1fr;padding:24px;}
     .foot-grid{grid-template-columns:1fr;}
   }
+  .platforms{margin-top:34px;margin-bottom:56px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+  .platforms span{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--shale-l);margin-right:6px;}
+  .plat{background:#fff;border-radius:12px;height:64px;padding:0 22px;display:flex;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18);}
+  .plat img{height:30px;width:auto;}
+  .plat.meta img{height:54px;}
+  .svc-tabs button img{height:22px;width:auto;display:inline-block;vertical-align:middle;margin-right:8px;}
+  .svc-tabs button .pair img{margin-right:4px;}
+  @media (max-width:640px){.plat{height:54px;padding:0 16px;}.plat img{height:24px;}.plat.meta img{height:38px;}}
 </style>
 </head>
 <body>
@@ -282,6 +290,12 @@
         <div class="stat"><b>100<small>%</small></b><span>enfocados en empresas que le venden a otras empresas</span></div>
         <div class="stat"><b>1</b><span>informe mensual con contactos generados y costo por contacto</span></div>
       </div>
+      <div class="platforms reveal" aria-label="Plataformas con las que trabajamos">
+        <span>Trabajamos con</span>
+        <div class="plat"><img src="img/google-ads.png" alt="Google Ads" width="608" height="119"></div>
+        <div class="plat"><img src="img/linkedin-ads.png" alt="LinkedIn Ads" width="538" height="122"></div>
+        <div class="plat meta"><img src="img/meta.png" alt="Meta" width="290" height="290"></div>
+      </div>
     </div>
   </section>
 
@@ -333,9 +347,9 @@
       </div>
 
       <div class="svc-tabs" role="tablist" aria-label="Plataforma">
-        <button role="tab" id="tab-g" aria-selected="true" aria-controls="panel-g">Google Ads</button>
-        <button role="tab" id="tab-li" aria-selected="false" aria-controls="panel-li" tabindex="-1">LinkedIn Ads</button>
-        <button role="tab" id="tab-meta" aria-selected="false" aria-controls="panel-meta" tabindex="-1">Meta Ads</button>
+        <button role="tab" id="tab-g" aria-selected="true" aria-controls="panel-g"><img src="img/google-ads-icon.png" alt="" width="113" height="108">Google Ads</button>
+        <button role="tab" id="tab-li" aria-selected="false" aria-controls="panel-li" tabindex="-1"><img src="img/linkedin-3d.png" alt="" width="242" height="242">LinkedIn Ads</button>
+        <button role="tab" id="tab-meta" aria-selected="false" aria-controls="panel-meta" tabindex="-1"><span class="pair"><img src="img/meta.png" alt="" width="290" height="290"><img src="img/facebook.png" alt="" width="256" height="256"></span>Meta Ads</button>
       </div>
 
       <div class="svc-panel" id="panel-g" role="tabpanel" aria-labelledby="tab-g">
